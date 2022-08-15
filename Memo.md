@@ -17,6 +17,7 @@
 
 - Archive
 - Unarchive
+- Duplicate 
 
 ## Filter & Sort
 
