@@ -1,3 +1,4 @@
 - [[Home]] 
 - Features
-  - [[Todo Manager]]
+  - [[Todo]]
+  - [[Project]]
