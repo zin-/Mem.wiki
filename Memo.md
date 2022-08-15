@@ -19,13 +19,23 @@
 - Unarchive
 - Duplicate 
 
-## Filter & Sort
+## Filter
 
-- Archived, Unarchived
+### Archived
+
+Archived, Unarchived をそれぞれ真偽値で指定する
 
 ### Incremental search 
 
-文字列による検索
+nameを文字列で検索する
+
+### 他の項目を追加・変更しやすいようにする
+
+具体的には？
+
+## Sort
+
+Archived, Unarchived の順が昇順
 
 # 備考
 - フレームワーク（list & details）として切り出す 
