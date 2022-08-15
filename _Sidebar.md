@@ -1,4 +1,8 @@
 - [[Home]] 
 - Features
   - [[Todo]]
-  - [[Project]]
+  - [[Project]] 
+- Architecture
+  - [[Notification]] 
+  - [[Platform]] 
+  - [[Home widget]] 
