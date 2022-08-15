@@ -1,5 +1,6 @@
 - [[Home]] 
 - Features
+  - [[Memo]] 
   - [[Todo]]
   - [[Project]] 
 - [[Architecture]]
