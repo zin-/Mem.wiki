@@ -2,7 +2,7 @@
 - Features
   - [[Todo]]
   - [[Project]] 
-- Architecture
+- [[Architecture]]
   - [[Notification]] 
   - [[Platform]] 
   - [[Persistence]] 
