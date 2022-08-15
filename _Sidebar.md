@@ -6,3 +6,4 @@
   - [[Notification]] 
   - [[Platform]] 
   - [[Home widget]] 
+  - [[Persistence]] 
