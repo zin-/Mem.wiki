@@ -5,5 +5,5 @@
 - Architecture
   - [[Notification]] 
   - [[Platform]] 
-  - [[Home widget]] 
   - [[Persistence]] 
+  - [[Logger]] 
