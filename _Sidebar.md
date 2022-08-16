@@ -2,6 +2,7 @@
 - Features
   - [[Memo]] 
   - [[Todo]]
+  - [[Habit]] 
   - [[Project]] 
 - [[Architecture]]
   - [[Notification]] 
