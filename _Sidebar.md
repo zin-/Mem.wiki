@@ -9,4 +9,3 @@
   - [[Platform]] 
   - [[Persistence]] 
   - [[Logger]] 
-- [[Idea]] 
